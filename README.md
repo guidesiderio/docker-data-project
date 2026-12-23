@@ -58,7 +58,14 @@ O notebook lê as credenciais do `.env` e acessa o banco em `localhost:5432`.
 
 ## Testes
 
-O projeto ainda não tem testes automatizados. A verificação disponível é a contagem acima e a seção de validação inicial do notebook.
+Os testes cobrem a limpeza, a URL do banco e a atomicidade da carga. Não precisam de Docker nem de PostgreSQL:
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
+Para conferir a carga no banco, use a contagem acima e a seção de validação inicial do notebook.
 
 ## Limitações
 
